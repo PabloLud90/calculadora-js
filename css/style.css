@@ -1,0 +1,127 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: linear-gradient(45deg, #62bcf0, #fffde7);
+}
+
+.container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.calculator {
+  position: relative;
+  width: auto;
+  height: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgb(187, 130, 130);
+  background-color: #fffde7;
+  /* Color Dark */
+}
+.calculator #display {
+  color: #0a1e23;
+  margin-top: 0 10px;
+  height: 130px;
+  width: auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+.calculator #equals {
+  height: 130px;
+}
+.calculator .buttons #clear {
+  background-color: #ffd5d8;
+  color: #43a1d8;
+}
+.calculator .btn-nymber {
+  background-color: #c3eaff;
+  color: #000000;
+}
+.calculator .btn-operator {
+  background-color: #d0e1ff;
+  color: #0a52be;
+}
+.calculator .btn-equals {
+  background-color: #adf9e7;
+  color: #000000;
+}
+.calculator.dark {
+  background-color: #333;
+}
+.calculator.dark #display {
+  color: #f8fafb;
+}
+.calculator.dark #clear {
+  background-color: #4C35AA;
+  color: #fff;
+}
+.calculator.dark .btn-number {
+  background-color: #8efda6;
+  color: black;
+  font-weight: 600;
+}
+.calculator.dark .btn-operator {
+  background-color: #f0db4f;
+  color: #333;
+  font-weight: 600;
+}
+.calculator.dark .btn-equals {
+  background-color: #f23b00;
+  color: #ffffff;
+}
+
+.theme-toggler {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #fff;
+  cursor: pointer;
+  z-index: 1;
+}
+.theme-toggler::before {
+  content: " ";
+  position: absolute;
+  height: 30px;
+  width: 30px;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background-color: #333;
+  z-index: -1;
+}
+
+.theme-toggler .active {
+  color: #333;
+}
+.theme-toggler .activebefore {
+  background-color: #fff;
+}
+
+button {
+  height: 60px;
+  width: 60px;
+  border: 0;
+  border-radius: 30px;
+  margin: 5px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}/*# sourceMappingURL=style.css.map */
